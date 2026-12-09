@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: kubefirst-bin
+  binname: kubefirst-bin
+  visiblename: kubefirst-bin
+  version: 2.10.5
+  origversion: 2.10.5-1
+  status: newest
+  summary: The Kubefirst Open Source Platform
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
 - repo: homebrew
   srcname: kubefirst
   visiblename: kubefirst
@@ -57,6 +69,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: kubefirst
+  visiblename: kubefirst
+  version: 2.10.5
+  origversion: null
+  status: newest
+  summary: Tool to create instant GitOps platforms that integrate some of the best tools in cloud native from scratch
+  maintainers:
+    - github@une-pause-cafe.fr
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: kubefirst
   visiblename: kubefirst
   version: 2.10.5
