@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: kubefirst
+  visiblename: kubefirst
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: GitOps Infrastructure & Application Delivery Platform for kubernetes
 - repo: aur
   srcname: kubefirst-bin
   binname: kubefirst-bin
@@ -16,13 +23,6 @@
   version: 2.10.5
   origversion: null
   status: newest
-  summary: GitOps Infrastructure & Application Delivery Platform for kubernetes
-- repo: homebrew
-  srcname: kubefirst
-  visiblename: kubefirst
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: GitOps Infrastructure & Application Delivery Platform for kubernetes
 - repo: nix_stable_24_05
   srcname: kubefirst
@@ -113,10 +113,22 @@
     - kubefirst-zsh-completion
   visiblename: kubefirst
   version: 2.10.5
-  origversion: 2.10.5-1.7
+  origversion: 2.10.5-1.8
   status: newest
   summary: CLI for the KubeFirst GitOps Infrastructure & Application Delivery Platform
   licenses:
     - MIT
   categories:
     - Unspecified
+- repo: vaur
+  srcname: kubefirst-bin
+  binname: kubefirst-bin
+  visiblename: kubefirst-bin
+  version: 2.10.5
+  origversion: 2.10.5-1
+  status: newest
+  summary: The Kubefirst Open Source Platform
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
